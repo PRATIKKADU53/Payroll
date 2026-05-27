@@ -1,0 +1,18 @@
+{
+  "name": "pratik-payroll",
+  "version": "1.0.0",
+  "description": "Premium Employee Attendance & Payroll Management Server Application",
+  "main": "server.js",
+  "bin": "server.js",
+  "pkg": {
+    "assets": [
+      "public/**/*"
+    ]
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {},
+  "author": "Antigravity",
+  "license": "ISC"
+}

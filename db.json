@@ -1,0 +1,429 @@
+{
+  "employees": [
+    {
+      "id": "114943",
+      "name": "AKSHAY NIVANGUNE",
+      "designation": "Machine Operater",
+      "department": "Engineering",
+      "doj": "2026-05-27",
+      "contact": "1234567890",
+      "salary": {
+        "type": "Hourly",
+        "basic": 0,
+        "hra": 0,
+        "hourlyRate": 200,
+        "allowances": 0,
+        "otRate": 200
+      },
+      "compliance": {
+        "pf": false,
+        "esi": false,
+        "ptState": "None"
+      },
+      "bank": {
+        "name": "asdfghj",
+        "account": "123567",
+        "ifsc": "1234567",
+        "method": "Bank Transfer"
+      },
+      "avatar": "AN"
+    },
+    {
+      "id": "111111111",
+      "name": "Pratik",
+      "designation": "Programmer",
+      "department": "Engineering",
+      "doj": "2026-05-27",
+      "contact": "1234567890",
+      "salary": {
+        "type": "Hourly",
+        "basic": 0,
+        "hra": 0,
+        "hourlyRate": 100,
+        "allowances": 0,
+        "otRate": 100
+      },
+      "compliance": {
+        "pf": false,
+        "esi": false,
+        "ptState": "None"
+      },
+      "bank": {
+        "name": "asdfghj",
+        "account": "123567",
+        "ifsc": "1234567",
+        "method": "Bank Transfer"
+      },
+      "avatar": "P"
+    },
+    {
+      "id": "121212121",
+      "name": "anyaaaa",
+      "designation": "Programmer",
+      "department": "Engineering",
+      "doj": "2026-05-27",
+      "contact": "1234567890",
+      "salary": {
+        "type": "Hourly",
+        "basic": 50000,
+        "hra": 0,
+        "hourlyRate": 100,
+        "allowances": 0,
+        "otRate": 100
+      },
+      "compliance": {
+        "pf": false,
+        "esi": false,
+        "ptState": "None"
+      },
+      "bank": {
+        "name": "asdfghj",
+        "account": "123567",
+        "ifsc": "1234567",
+        "method": "Bank Transfer"
+      },
+      "avatar": "A"
+    }
+  ],
+  "attendance": [
+    {
+      "empCode": "114943",
+      "date": "2026-05-02",
+      "punches": [
+        "09:25",
+        "22:04"
+      ],
+      "in": "09:25",
+      "out": "22:04",
+      "status": "Late",
+      "duration": 12.65,
+      "overtime": 4.7,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-04",
+      "punches": [
+        "09:09",
+        "21:24"
+      ],
+      "in": "09:09",
+      "out": "21:24",
+      "status": "Present",
+      "duration": 12.25,
+      "overtime": 4.3,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-05",
+      "punches": [
+        "09:03",
+        "21:22"
+      ],
+      "in": "09:03",
+      "out": "21:22",
+      "status": "Present",
+      "duration": 12.32,
+      "overtime": 4.3,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-06",
+      "punches": [
+        "09:00",
+        "18:36"
+      ],
+      "in": "09:00",
+      "out": "18:36",
+      "status": "Present",
+      "duration": 9.6,
+      "overtime": 1.6,
+      "deductions": 100
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-07",
+      "punches": [
+        "09:15",
+        "19:48"
+      ],
+      "in": "09:15",
+      "out": "19:48",
+      "status": "Present",
+      "duration": 10.55,
+      "overtime": 2.6,
+      "deductions": 100
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-08",
+      "punches": [
+        "09:11",
+        "15:25",
+        "21:18"
+      ],
+      "in": "09:11",
+      "out": "21:18",
+      "status": "Present",
+      "duration": 12.12,
+      "overtime": 4.1,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-09",
+      "punches": [
+        "09:03",
+        "21:22"
+      ],
+      "in": "09:03",
+      "out": "21:22",
+      "status": "Present",
+      "duration": 12.32,
+      "overtime": 4.3,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-11",
+      "punches": [
+        "09:05",
+        "20:48"
+      ],
+      "in": "09:05",
+      "out": "20:48",
+      "status": "Present",
+      "duration": 11.72,
+      "overtime": 3.7,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-12",
+      "punches": [
+        "09:00",
+        "21:31"
+      ],
+      "in": "09:00",
+      "out": "21:31",
+      "status": "Present",
+      "duration": 12.52,
+      "overtime": 4.5,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-13",
+      "punches": [
+        "09:43",
+        "21:21"
+      ],
+      "in": "09:43",
+      "out": "21:21",
+      "status": "Late",
+      "duration": 11.63,
+      "overtime": 3.6,
+      "deductions": 100
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-15",
+      "punches": [
+        "09:35",
+        "21:13"
+      ],
+      "in": "09:35",
+      "out": "21:13",
+      "status": "Late",
+      "duration": 11.63,
+      "overtime": 3.6,
+      "deductions": 100
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-16",
+      "punches": [
+        "09:17",
+        "21:29"
+      ],
+      "in": "09:17",
+      "out": "21:29",
+      "status": "Late",
+      "duration": 12.2,
+      "overtime": 4.2,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-17",
+      "punches": [
+        "09:48"
+      ],
+      "in": "09:48",
+      "out": "",
+      "status": "Present",
+      "duration": 0,
+      "overtime": 0,
+      "deductions": 100
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-19",
+      "punches": [
+        "09:04",
+        "21:22"
+      ],
+      "in": "09:04",
+      "out": "21:22",
+      "status": "Present",
+      "duration": 12.3,
+      "overtime": 4.3,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-20",
+      "punches": [
+        "09:17",
+        "18:49"
+      ],
+      "in": "09:17",
+      "out": "18:49",
+      "status": "Late",
+      "duration": 9.53,
+      "overtime": 1.5,
+      "deductions": 100
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-23",
+      "punches": [
+        "09:05",
+        "21:20"
+      ],
+      "in": "09:05",
+      "out": "21:20",
+      "status": "Present",
+      "duration": 12.25,
+      "overtime": 4.3,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-24",
+      "punches": [
+        "12:52",
+        "21:24"
+      ],
+      "in": "12:52",
+      "out": "21:24",
+      "status": "Late",
+      "duration": 8.53,
+      "overtime": 0.5,
+      "deductions": 100
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-25",
+      "punches": [
+        "09:00",
+        "21:18"
+      ],
+      "in": "09:00",
+      "out": "21:18",
+      "status": "Present",
+      "duration": 12.3,
+      "overtime": 4.3,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-26",
+      "punches": [
+        "09:20",
+        "21:17"
+      ],
+      "in": "09:20",
+      "out": "21:17",
+      "status": "Late",
+      "duration": 11.95,
+      "overtime": 3.9,
+      "deductions": 0
+    },
+    {
+      "empCode": "114943",
+      "date": "2026-05-27",
+      "punches": [
+        "09:06"
+      ],
+      "in": "09:06",
+      "out": "",
+      "status": "Present",
+      "duration": 0,
+      "overtime": 0,
+      "deductions": 0
+    },
+    {
+      "empCode": "111111111",
+      "date": "2026-05-01",
+      "punches": [
+        "09:00:00",
+        "20:00:00"
+      ],
+      "in": "09:00:00",
+      "out": "20:00:00",
+      "status": "Present",
+      "duration": 11,
+      "overtime": 2.5,
+      "deductions": 0
+    },
+    {
+      "empCode": "121212121",
+      "date": "2026-05-01",
+      "punches": [
+        "09:00:00",
+        "21:00:00"
+      ],
+      "in": "09:00:00",
+      "out": "21:00:00",
+      "status": "Present",
+      "duration": 12,
+      "overtime": 4,
+      "deductions": 0
+    }
+  ],
+  "loans": [
+    {
+      "empCode": "114943",
+      "amount": 8000,
+      "emi": 4000,
+      "tenure": 2,
+      "date": "2026-05-27",
+      "reason": "Medical Emergency",
+      "id": "LOAN947",
+      "repaid": 0,
+      "payments": []
+    }
+  ],
+  "payrolls": [],
+  "settings": {
+    "company": {
+      "name": "PRATIK ENGINEERING",
+      "address": "Narhe-400046",
+      "pan": "AAACP1234E",
+      "tan": "MUMP01234D",
+      "gst": "1234567890",
+      "registration": "PF/MH/BAN/0012345/000"
+    },
+    "rules": {
+      "workStart": "09:00",
+      "workEnd": "21:00",
+      "gracePeriod": 15,
+      "latePenaltyMin": 30,
+      "earlyPenaltyMin": 30
+    },
+    "themeColor": "#8b5cf6"
+  }
+}
